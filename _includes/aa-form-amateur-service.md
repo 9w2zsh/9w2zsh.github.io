@@ -78,9 +78,11 @@ Sign and date Section 7, and attach the following mandatory supporting documents
 3. Aerial / Antenna Sketch (a simple hand-drawn or printed diagram showing your antenna setup, mast height, and building height).
 4. Statutory Declaration of Secrecy (Appendix C) — must be stamped and signed before a Commissioner for Oaths (Pesuruhjaya Sumpah), Magistrate, or Justice of the Peace.
 5. Reference Letter (Appendix B) — signed by a Class A operator or MARTS representative (check the MARTS MCMC Guide if you need an endorsement template).
-If you let me know:
-• Your license class (Class A or Class B)
-• Your radio brand and model
+
+Tiara Putra (Taman Tiara Putra) in Bukit Rahman Putra, Sungai Buloh, Selangor is located at approximately 3.2367° N, 101.5549° E with an elevation of 63 meters (207 feet).
+• Latitude. 3.23673° N (3° 14′ 12″ N)
+• Longitude. 101.55491° E (101° 33′ 18″ E)
+• Elevation. 63 meters (207 feet) above sea level
 • Whether this is a new application or renewal
 I can generate the exact technical specs (power, emission designator, and frequency bands) for your specific radio.
 
