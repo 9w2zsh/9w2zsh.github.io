@@ -1,5 +1,5 @@
 ---
-title = "Update allstarlink node 608110.md
+title = "Update allstarlink node 608110.md"
 categories = [allstarlink]
 tags = [node608110]
 ---
